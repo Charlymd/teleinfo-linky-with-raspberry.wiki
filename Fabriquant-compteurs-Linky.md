@@ -1,0 +1,19 @@
+Le numéro de compteur Linky permet de déterminer : 
+- Le fabricant
+- Le modèle
+- L'année de fabrication
+- Le numéro de série
+
+pour commencer, j'ai rajouter la liste des ID/Nom des fabricants (avec un C) connus à ce jour.
+La mention 1M informe que la série concernée à dépassée 1 million d'unité.
+
+02	SagemCom
+03	ITRON ou Actaris
+04	Landis&Gyr
+06	ITRON
+34	ELSTER - HONEYWELL
+81	SagemCom 1M
+82	Landis&Gyr 1M
+83	ELSTER - HONEYWELL 1M
+84	SagemCom 1M
+85	ITRON 1M
